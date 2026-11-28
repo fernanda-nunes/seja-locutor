@@ -38,7 +38,7 @@ export const AulaAvulsa = () => {
         </div>
 
         {/* COLUNA DIREITA — VÍDEO */}
-        <div className="relative w-full overflow-hidden rounded-3xl border border-violet-200/80 bg-gradient-to-b from-violet-100/80 via-violet-50/75 to-purple-100/70 p-4 shadow-sm transition-all duration-300 hover:border-violet-300 hover:shadow-lg hover:shadow-violet-200/40 sm:p-5">
+        <div className="relative w-full overflow-hidden rounded-3xl border border-violet-200/80 bg-linear-to-b from-violet-100/80 via-violet-50/75 to-purple-100/70 p-4 shadow-sm transition-all duration-300 hover:border-violet-300 hover:shadow-lg hover:shadow-violet-200/40 sm:p-5">
           <div className="pointer-events-none absolute inset-x-8 top-0 h-20 rounded-full bg-violet-300/20 blur-2xl" />
 
           <div className="relative flex flex-col items-center gap-4">

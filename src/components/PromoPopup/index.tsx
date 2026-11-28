@@ -81,7 +81,7 @@ export function PromoPopup({
             href={checkoutUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 via-fuchsia-600 to-amber-500 px-4 py-3 text-center text-sm font-bold text-white shadow-lg transition hover:brightness-110 sm:text-base"
+            className="flex w-full items-center justify-center gap-2 rounded-xl bg-linear-to-r from-violet-600 via-fuchsia-600 to-amber-500 px-4 py-3 text-center text-sm font-bold text-white shadow-lg transition hover:brightness-110 sm:text-base"
           >
             <span>Compre aqui</span>
             <span aria-hidden="true">→</span>

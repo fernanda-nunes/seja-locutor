@@ -81,7 +81,7 @@ export const Mentoria = () => {
                                 {beneficios.map((beneficio) => (
                                     <div
                                         key={beneficio.titulo}
-                                        className="group relative overflow-hidden rounded-2xl border border-violet-200/80 bg-gradient-to-br from-violet-100/80 via-violet-50/70 to-purple-100/75 p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-violet-400/70 hover:shadow-lg hover:shadow-violet-200/50"
+                                        className="group relative overflow-hidden rounded-2xl border border-violet-200/80 bg-linear-to-br from-violet-100/80 via-violet-50/70 to-purple-100/75 p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-violet-400/70 hover:shadow-lg hover:shadow-violet-200/50"
                                     >
                                         <div className="pointer-events-none absolute -right-6 -top-6 h-20 w-20 rounded-full bg-violet-300/25 blur-xl transition-transform duration-300 group-hover:scale-125" />
 
@@ -102,7 +102,7 @@ export const Mentoria = () => {
                         </div>
 
                         {/* DIFERENCIAL COM BACKGROUND ESTILIZADO */}
-                        <div className="relative overflow-hidden rounded-2xl border border-violet-200/90 border-l-4 border-l-violet-600 bg-gradient-to-br from-purple-100/85 via-violet-50 to-violet-100/70 p-5 shadow-sm sm:p-6">
+                        <div className="relative overflow-hidden rounded-2xl border border-violet-200/90 border-l-4 border-l-violet-600 bg-linear-to-br from-purple-100/85 via-violet-50 to-violet-100/70 p-5 shadow-sm sm:p-6">
                             <div className="pointer-events-none absolute -bottom-10 -right-10 h-32 w-32 rounded-full bg-violet-400/15 blur-2xl" />
 
                             {/* ÍCONE E TÍTULOS */}
@@ -146,7 +146,7 @@ export const Mentoria = () => {
 
                     <div className="relative space-y-5">
                         {/* CARD DO VÍDEO (MAIS FINO + BACKGROUND ESTILIZADO) */}
-                        <div className="relative w-full overflow-hidden rounded-3xl border border-violet-200/80 bg-gradient-to-b from-violet-100/80 via-violet-50/75 to-purple-100/70 p-4 shadow-sm transition-all duration-300 hover:border-violet-300 hover:shadow-lg hover:shadow-violet-200/40 sm:p-5">
+                        <div className="relative w-full overflow-hidden rounded-3xl border border-violet-200/80 bg-linear-to-b from-violet-100/80 via-violet-50/75 to-purple-100/70 p-4 shadow-sm transition-all duration-300 hover:border-violet-300 hover:shadow-lg hover:shadow-violet-200/40 sm:p-5">
                             <div className="pointer-events-none absolute inset-x-8 top-0 h-20 rounded-full bg-violet-300/20 blur-2xl" />
 
                             <div className="relative flex flex-col items-center gap-4">
@@ -167,7 +167,7 @@ export const Mentoria = () => {
                                     </p>
                                 </div>
 
-                                <div className="w-full max-w-[200px] overflow-hidden rounded-2xl bg-neutral-900 shadow-md shadow-violet-200/60 ring-1 ring-violet-300/70">
+                                <div className="w-full max-w-50 overflow-hidden rounded-2xl bg-neutral-900 shadow-md shadow-violet-200/60 ring-1 ring-violet-300/70">
                                     <video
                                         src={VideoApresentacao}
                                         poster={posterGuilherme}
@@ -183,7 +183,7 @@ export const Mentoria = () => {
                         </div>
 
                         {/* EMPRESAS (MAIS FINO + BACKGROUND ESTILIZADO) */}
-                        <div className="relative overflow-hidden rounded-3xl border border-violet-200/80 bg-gradient-to-br from-purple-100/80 via-violet-50/85 to-violet-100/75 p-4 shadow-sm sm:p-6">
+                        <div className="relative overflow-hidden rounded-3xl border border-violet-200/80 bg-linear-to-br from-purple-100/80 via-violet-50/85 to-violet-100/75 p-4 shadow-sm sm:p-6">
                             <div className="pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full bg-violet-300/25 blur-2xl" />
 
                             <div className="relative">
