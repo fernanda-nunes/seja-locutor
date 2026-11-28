@@ -51,28 +51,28 @@ export function PromoPopup({
       role="dialog"
       aria-modal="true"
       aria-labelledby="promo-popup-title"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-3 backdrop-blur-xs"
+      className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-black/75 p-3 backdrop-blur-xs"
       onClick={() => setIsOpen(false)}
     >
       <div
-        className="relative flex max-h-[94vh] w-full max-w-sm flex-col overflow-hidden rounded-3xl border border-violet-500/30 bg-neutral-950 text-white shadow-2xl"
+        className="relative my-auto flex max-h-[94dvh] w-full max-w-sm flex-col overflow-y-auto rounded-3xl border border-violet-500/30 bg-neutral-950 text-white shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={() => setIsOpen(false)}
           aria-label="Fechar pop-up"
-          className="absolute right-3 top-3 z-10 flex h-8 w-8 cursor-pointer items-center justify-center rounded-full bg-black/70 text-base font-bold text-white transition hover:bg-black"
+          className="sticky top-3 z-10 ml-auto mr-3 mt-3 flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-full bg-black/70 text-base font-bold text-white transition hover:bg-black"
         >
           ×
         </button>
 
-        <div className="min-h-0 flex-1 bg-neutral-900">
+        <div className="-mt-11 bg-neutral-900">
           <img
             id="promo-popup-title"
             src={flyerImg}
             alt="Curso de Locução com Rita Mirone - Black Friday: experimente uma aula do curso de locução por apenas R$ 27"
-            className="h-full w-full object-contain"
+            className="max-h-[62dvh] w-full object-contain"
           />
         </div>
 
