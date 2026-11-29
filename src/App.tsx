@@ -1,6 +1,6 @@
 import { RouterProvider, createRouter } from "@tanstack/react-router";
 import { routeTree } from "./router-tree-gen";
-import { PromoPopup } from "./components/PromoPopup";
+
 
 export const router = createRouter({
   routeTree,
@@ -16,7 +16,7 @@ export function App() {
   return (
     <>
       <RouterProvider router={router} />
-      <PromoPopup checkoutUrl="https://pay.kiwify.com.br/UHv1Mn4" />
+      
     </>
   );
 }
