@@ -1,7 +1,7 @@
 import { CardsAbout } from "./cardsAbout";
 import IconRita from "../../../assets/images/capa-video-sobre.webp";
 import VideoApresentacao from "../../../assets/videos/apresentacao-curso-rita.mp4";
-import { BotaoBlackFriday } from "../../Button/blackfriday";
+import { BotaoPadrao } from "../../Button/padrao";
 
 export const Curso = () => {
   return (
@@ -45,7 +45,7 @@ export const Curso = () => {
             </video>
           </div>
 
-          <BotaoBlackFriday />
+          <BotaoPadrao />
 
         </div>
 

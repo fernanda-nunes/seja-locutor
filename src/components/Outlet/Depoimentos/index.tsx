@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { BotaoBlackFriday } from "../../Button/blackfriday";
+import { BotaoPadrao } from "../../Button/padrao";
 
 import videoFernanda from "../../../assets/videos/fernanda-cipriano.mp4";   
 import videoWilson from "../../../assets/videos/wilson-alves.mp4";   
@@ -130,7 +130,7 @@ export const Depoimentos = () => {
         </div>
 
         {/* CTA / BOTÃO FINAL DE INSCRIÇÃO */}
-        <BotaoBlackFriday />
+        <BotaoPadrao />
 
       </div>
     </section>

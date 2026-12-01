@@ -9,7 +9,6 @@
   grid-template-columns: minmax(0, 1fr);
   grid-template-areas:
     "curso"
-    "aulaAvulsa"
     "mentoria"
     "quemSouEu"
     "depoimentos";
@@ -31,7 +30,7 @@
 
 .aulaAvulsa {
   grid-area: aulaAvulsa;
-  background-color: hwb(83 75% 2%);
+  background-color: lab(97.66% -13.81 20.52);
 }
 
 .mentoria {
@@ -41,7 +40,7 @@
 
 .quemSouEu {
   grid-area: quemSouEu;
-  background-color: hsl(180, 100%, 92%);
+  background-color: lab(84.41% 19.11 2.29);
 }
 
 .depoimentos {
