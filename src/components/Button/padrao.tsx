@@ -6,13 +6,26 @@ export const BotaoPadrao = () => {
 
    <div className="mt-16 text-center">
           <button
-            type="button"
-            onClick={() => window.open("https://pay.kiwify.com.br/ZzSIGgV", "_blank")}
-            className="group inline-flex items-center gap-3 rounded-full bg-violet-600 px-20 py-6 text-2xl font-semibold text-white shadow-lg shadow-violet-200 transition-all duration-300 hover:-translate-y-1 hover:bg-violet-700 hover:shadow-xl hover:shadow-violet-300 cursor-pointer"
-          >
-            Quero comprar o curso 
-            <span className="text-xl transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </button>
+              type="button"
+              onClick={() =>
+                window.open("https://pay.kiwify.com.br/TTG9O1p", "_blank")
+              }
+              className="group relative flex items-center justify-between gap-3 overflow-hidden rounded-xl bg-linear-to-r from-violet-600 via-yellow-600 to-fuchsia-600 px-30 py-5 text-left font-semibold text-white shadow-lg shadow-violet-600/30 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-fuchsia-600/40 cursor-pointer"
+            >
+              {/* Brilho sutil passando ao passar o mouse */}
+              <span className="pointer-events-none absolute inset-0 -translate-x-full bg-linear-to-r from-transparent via-white/20 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+
+              <span className="relative flex flex-col">
+                
+                <span className="text-base sm:text-lg font-bold leading-snug">
+                  Quero comprar o curso
+                </span>
+              </span>
+
+              <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/15 text-xl transition-transform duration-300 group-hover:translate-x-1 group-hover:bg-white/25">
+                →
+              </span>
+            </button>
         </div>
     
 </section>
