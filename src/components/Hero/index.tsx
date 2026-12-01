@@ -1,3 +1,4 @@
+
 import Banner from "../../assets/images/hero.webp";
 import Arrow from "../../assets/images/seta.png";
 import { Overlay } from "../Overlay";
@@ -5,12 +6,13 @@ import { Overlay } from "../Overlay";
 export const Hero = () => {
   return (
     <div className="container relative">
-      <section className="relative mb-5 h-[92svh] min-h-135 max-h-230 w-full overflow-hidden rounded-[20px]">
+      <section className="relative mb-5 h-[92svh] min-h-135 max-h-230w-full overflow-hidden rounded-[20px]">
+
         {/* Imagem de Fundo */}
         <img
           src={Banner}
           alt="Rita Mirone com um microfone"
-          className="h-full w-full rounded-[20px] object-cover object-top"
+          className="absolute inset-0 h-full w-full rounded-[20px] object-cover object-[center_top] sm:object-[center_20%] md:object-[center_15%] lg:object-top"
         />
 
         {/* Overlay (Texto) */}
@@ -30,10 +32,11 @@ export const Hero = () => {
         >
           <img
             src={Arrow}
-            alt="Rolar para baixo"
-            className="h-8 w-8 object-contain brightness-0 invert animate-bounce sm:h-9 sm:w-9"
+            alt=""
+            className="h-8 w-8 animate-bounce object-contain brightness-0 invert sm:h-9 sm:w-9"
           />
         </a>
+
       </section>
     </div>
   );

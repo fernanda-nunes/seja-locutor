@@ -7,7 +7,7 @@ export const BotaoPadrao = () => {
           type="button"
           onClick={() =>
             window.open(
-              "https://pay.kiwify.com.br/TTG9O1p",
+              "https://pay.kiwify.com.br/ZzSIGgV",
               "_blank"
             )
           }
